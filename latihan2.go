@@ -4,22 +4,20 @@ import "fmt"
 
 func main() {
 
-	// array
-	var values = [3]int{
-		1,
-		2,
-		3,
+	// for loop
+	totalPendapatan := 0
+
+	for i := 1; i <= 4; i++ {
+		harga := 0
+		if i % 2 == 0 {
+			harga = 20000
+		} else {
+			harga = 15000
+		}
+		totalPendapatan += harga
+		// fmt.Println(i)
+		fmt.Println("Antrean", i, "- Harga:", harga)
 	}
 
-	fmt.Println(values)
-	var names [3] string 
-	names [0] = "Maulana"
-	names [1] = "Riski"
-	names [2] = "Alin"
-	fmt.Println(names) 
-	fmt.Println(len(values))
-
-// slice 
-names := [...]string{"maul","geda","gedi",}
-fmt.Println(names)
+	fmt.Println("Total Pendapatan:",totalPendapatan)
 }
