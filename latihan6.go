@@ -3,6 +3,7 @@ package main
 import "fmt"
 
 func main() {
+	// Variadic Function
 	pesananMeja2 := []int{15000, 25000, 10000}
 
 	fmt.Println("Meja 1:", hitungTotal(10000, 12000, 20000))
