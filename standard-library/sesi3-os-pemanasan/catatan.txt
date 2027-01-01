@@ -1,2 +1,4 @@
 Belajar Go Sesi 3
 Status: Makin paham!
+Update: Berhasil append tanpa menimpa!
+Update: Berhasil append tanpa menimpa!
